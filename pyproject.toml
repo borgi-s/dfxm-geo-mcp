@@ -4,14 +4,14 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "dfxm-geo-mcp"
-version = "0.1.0"
+version = "0.1.1"
 description = "MCP server for the dfxm-geo dark-field X-ray microscopy forward model"
 readme = "README.md"
 requires-python = ">=3.11"
 license = {text = "MIT"}
 authors = [{name = "Sina Borgi", email = "borgi@dtu.dk"}]
 dependencies = [
-    "fastmcp>=3",
+    "fastmcp>=3,<4",
     "dfxm-geo[cif]>=3.0.0",
     "pillow>=10",
     "platformdirs>=4",
